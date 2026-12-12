@@ -101,3 +101,4 @@ Automated test set generation was attempted using the RAGAS `TestsetGenerator` w
 - Document metadata enrichment (rule numbers, amendment flags) deferred to v2
 - Explore Reranking of retrieved chunks
 - Include aspects of Monitoring with relevant metrics
+- Migrate from weaviate to chroma
